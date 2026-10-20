@@ -1,0 +1,46 @@
+---
+import { getCollection } from "astro:content";
+import DevCollections from "../../components/DevCollections.svelte";
+
+// path: page route under /collections, collection: content collection name
+const allGroups = [
+    {
+        title: "Lecture Notes",
+        items: [
+            { title: "2026 Fall - EOOMP", path: "2026fall-eoomp", collection: "collections/lecture_notes-2026-2fall-eoomp" },
+            { title: "2026 Fall - Technical Informatics", path: "2026fall-technical_informatics", collection: "collections/lecture_notes-2026-2fall-technical_informatics" },
+            { title: "2026 Spring - Logic", path: "2026spring-logic", collection: "collections/lecture_notes-2026-1spring-logic" },
+            { title: "2026 Spring - Linear Algebra", path: "2026spring-linear_algebra", collection: "collections/lecture_notes-2026-1spring-linear_algebra" },
+            { title: "2025 Fall - Analysis", path: "2025fall-analysis", collection: "collections/lecture_notes-2025-2fall-analysis" },
+            { title: "2025 Fall - Discrete Structures", path: "2025fall-discrete_structures", collection: "collections/lecture_notes-2025-2fall-discrete_structures" },
+        ],
+    },
+    {
+        title: "Notes",
+        items: [
+            { title: "Standards", path: "standards", collection: "collections/standards" },
+            { title: "Math", path: "math", collection: "collections/math" },
+            { title: "C++", path: "cpp", collection: "collections/cpp" },
+        ],
+    },
+];
+
+// hide collections without any visible entry
+const groups = (
+    await Promise.all(
+        allGroups.map(async (group) => ({
+            title: group.title,
+            items: (
+                await Promise.all(
+                    group.items.map(async (item) => {
+                        const entries = await getCollection(item.collection as any);
+                        return entries.some((e: any) => e.data.visibility) ? item : null;
+                    })
+                )
+            ).filter(Boolean),
+        }))
+    )
+).filter((group) => group.items.length > 0);
+---
+
+<DevCollections groups={groups} client:load />

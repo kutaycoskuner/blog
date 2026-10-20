@@ -33,10 +33,26 @@ import subprocess
 import sys
 
 
+def remove_hidden_divs(text: str) -> str:
+    pattern = re.compile(
+        r"<div\b"
+        r"(?=[^>]*\bhidden\b|"
+        r"[^>]*\bstyle\s*=\s*[\"'][^\"']*display\s*:\s*none[^\"']*[\"'])"
+        r"[^>]*>"
+        r".*?"
+        r"</div\s*>",
+        re.IGNORECASE | re.DOTALL,
+    )
+
+    return pattern.sub("", text)
+
 def prepare_markdown(source: Path) -> Path:
     prepared = source.with_name(f"{source.stem}.pandoc.md")
 
     text = source.read_text(encoding="utf-8")
+    
+    text = remove_hidden_divs(text)
+    
     lines = text.splitlines(keepends=True)
 
     output = []
