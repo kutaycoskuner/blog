@@ -2,6 +2,8 @@
 import NavigationLeftHover from "../components/NavigationLeftHover.svelte";
 import GotoTop from "../components/GotoTop.svelte";
 import ColorMode from "../components/ColorMode.svelte";
+// bundled locally: same version as rehype-katex, no extra render-blocking CDN request
+import "katex/dist/katex.min.css";
 const BASE_URL = import.meta.env.BASE_URL;
 ---
 
@@ -39,7 +41,6 @@ const BASE_URL = import.meta.env.BASE_URL;
 <style is:global>
     /* @import "katex/dist/katex.min.css"; */
     @import "../styles/main.css";
-    @import url("https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css");
     html,
     body {
         margin: 0;

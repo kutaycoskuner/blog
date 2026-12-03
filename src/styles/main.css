@@ -150,7 +150,7 @@
 @media (max-width: 480px) {
     :root {
         --navigation-height: var(--navigation-height-mobile);
-        --page-width: var(var(--page-width-mobile));
+        --page-width: var(--page-width-mobile);
         line-height: var(--line-height);
     }
 
@@ -161,7 +161,7 @@
 @media (min-width: 481px) and (max-width: 1024px) {
     :root {
         --navigation-height: var(--navigation-height-tablet);
-        --page-width: var(var(--page-width-tablet));
+        --page-width: var(--page-width-tablet);
         line-height: var(--line-height);
     }
 
@@ -172,7 +172,7 @@
 @media (min-width: 1025px) {
     :root {
         --navigation-height: var(--navigation-height-pc);
-        --page-width: var(var(--page-width-pc));
+        --page-width: var(--page-width-pc);
         line-height: var(--line-height);
     }
 

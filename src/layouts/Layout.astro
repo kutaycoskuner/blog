@@ -3,8 +3,12 @@ import NavigationLeftHover from "../components/NavigationLeftHover.svelte";
 import GotoTop from "../components/GotoTop.svelte";
 import ColorMode from "../components/ColorMode.svelte";
 import DevlogNav from "../components/DevlogNav.svelte";
+// bundled locally: same version as rehype-katex, no extra render-blocking CDN request
+import "katex/dist/katex.min.css";
 
 const BASE_URL = import.meta.env.BASE_URL;
+// prev/next navigation is only meaningful on devlog pages
+const isDevlog = Astro.url.pathname.includes("/devlog/");
 ---
 
 <!doctype html>
@@ -34,14 +38,14 @@ const BASE_URL = import.meta.env.BASE_URL;
     </head>
     <body>
         <!-- Left navigation -->
-        <NavigationLeftHover client:load />
+        <NavigationLeftHover client:idle />
 
         <!-- Positional -->
-        <GotoTop client:load />
+        <GotoTop client:idle />
 
         <!-- Top-right fixed icons -->
         <ColorMode client:load />
-        <DevlogNav client:load />
+        {isDevlog && <DevlogNav client:idle />}
 
         <!-- Main body -->
         <div class="slot">
@@ -54,7 +58,6 @@ const BASE_URL = import.meta.env.BASE_URL;
     @import "../styles/main.css";
     @import "../styles/citation.css";
     @import "../styles/markdown.css";
-    @import url("https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css");
     html,
     body {
         margin: 0;

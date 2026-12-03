@@ -43,4 +43,5 @@ const groups = (
 ).filter((group) => group.items.length > 0);
 ---
 
-<DevCollections groups={groups} client:load />
+<!-- static list of links: no hydration needed -->
+<DevCollections groups={groups} />
