@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10.1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Kutay Coskuner" />
+  <meta name="description" content="test" />
+  <title>İmge, Temsil ve Olgu</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">İmge, Temsil ve Olgu</h1>
+<p class="author">Kutay Coskuner</p>
+</header>
+<h2 id="notre-dame-in-kamburu">Notre Dame in Kamburu</h2>
+<p>Kalabalığın yuhaladığı, iğrendiği, korktuğu ve okuyucunun pek de
+kolay kendini bağdaştıramayacağı bir karakter Quasimodo: Victor Hugo’nun
+önemli eserlerinden biri olan Notre Dame’ın Kamburu’nun başkarakteri. Bu
+yapıtla olan tanışıklığım, kitabı okumadan önce Disney’in yaptığı
+animasyon filmiyle gerçekleşmişti. Animasyon, orijinal eserden oldukça
+farklı olsa da, eserin üzerine kurulu olduğu değerleri yansıtıyor
+diyebiliriz. Kısaca hatırlatmak gerekirse, kitap Orta Çağ’da Paris’in
+ünlü Notre Dame Katedrali’nde çancılık yapan kambur Quasimodo’nun trajik
+hikâyesini anlatıyor. Bu yapıtı özel kılan ve kalıcı bir yer edinmesini
+sağlayan şey ise — ki elbette o zamanlar bunu bu şekilde ifade
+edemiyordum — beğeni kazanmış pek çok hikâyede gördüğümüz “seçilmiş
+kişi” kalıbının neredeyse tam bir antitezi olması.</p>
+<p>Klasik seçilmiş kişi hikâyelerinde, kaderi insanlığı kurtarmak olan
+bir ana karakter karşımıza çıkar. Zorluklarla mücadele eder ve
+karşısındaki düşmanı yenerek zafere ulaşır. Zaten çoğu zaman bu zafer,
+bir kader ya da önceden yazılmış bir yazgı aracılığıyla öngörülmüştür.
+Her şey plana uygun ilerlediğinde ise seyirci bir doyum hissine ulaşır.
+Popüler kültürden birkaç örnek vermek gerekirse, Star Wars’un Luke
+Skywalker’ı, Matrix’in Neo’su, Harry Potter ve Naruto; daha klasik
+örneklerde ise Theseus ve Kral Arthur, seçilmiş kişi hikâyelerine örnek
+olarak sunulabilir. <a href="#fn1" class="footnote-ref" id="fnref1"
+role="doc-noteref"><sup>1</sup></a></p>
+<p>Quasimodo’da ise tam tersini görüyoruz. Ana karakterimiz şanssız
+doğmuş, canavar gibi görünen, kaderinde dünyayı kurtarmak olmayan,
+ezilmiş ve hor görülmüş bir kambur. Nitekim hikâyesi de mutlu sonla
+bitemiyor. Fakat Quasimodo’nun görünüşü ile diğer insanların ona
+atfettiği özellikler hiç örtüşmüyor: O, olağanüstü kibar, kimsenin idrak
+edemediği derinliği ve sevgiyi anlayabilen, iyi niyetli bir karakter.
+Eseri tecrübe etmemiş okuyuculara daha fazla spoiler vermemek için
+burada kesiyorum. Animasyonu izlemenizi ve zaman ayırırsanız kitabını
+okumanızı şiddetle tavsiye ederim.</p>
+<p align="center">
+<img class="img60" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20250326-disney-hunchback-of-notre-dame-review-1996-1-780x470.png" />
+<br/> <sub class="sub-num">Figür 1.</sub> <sub class="sub-desc">
+Quassimodo: Disney’in Notre Dame’ın Kamburu Animasyonundan bir kare.
+</sub> <sub class="sub-year"> 1996. </sub>
+<sub class="sub-src">https://www.hollywoodintoto.com/wp-content/uploads/2021/07/disney-hunchback-of-notre-dame-review-1996-1-780x470.jpg</sub>
+</p>
+<p>Peki, bu yapıt neden önemli? Notre Dame’ın Kamburu, aslında bilinçli
+olarak kurgulanmış bir şekilde sizi imge ile olgu arasındaki farkı
+derinlemesine sorgulamaya itiyor. Quasimodo’dan bireye genellersek: Bir
+kişinin karakteri ile dış görünüşü her zaman örtüşmeyebilir. Çok iyi ve
+düzgün görünen biri kötü niyetli olabilirken, korkunç görünen biri
+aslında çok iyi kalpli olabilir. Bir diğer deyişle, görüntü ile içerik
+bağdaşmayabilir.</p>
+<p>Bu kavramları bir üst iterasyonda, daha kuramsal bir perspektiften
+ele alırsak: Doğadaki her nesne, olay veya düşünce (bu yazıda “olgu”
+olarak adlandırılacaktır), bizim ona dair algımız ve deneyimlerimiz
+doğrultusunda zihnimizde bir imge oluşturur. Dünyayı ve çevremizi bu
+imgeler üzerinden deneyimleriz. Olgu, bizim onu algılama ve yorumlama
+şeklimiz aracılığıyla imgeyi oluşturduğu için, bu iki kavram arasında
+önemli farklılıklar olabilir. Daha doğru bir ifadeyle, olguyu birebir
+kopyalayamayacağımızdan, her imge olguya dair bir referans veya gösterge
+olarak var olur. Bu durum, bu yazının ana önermesi olan şu ifadeyi
+gösterir: İmge ile olgu arasında doğrudan bir bağlantı olması şart
+değildir.</p>
+<p><strong>Literatürde İmge ve Olgu</strong></p>
+<p>Yazının ana konusu olan bu kavramlar arasındaki ilişki, farklı
+araştırmacı ve düşünürler tarafından farklı şekillerde yorumlanmıştır.
+Bu nedenle, öncelikle bir tanım setiyle başlamanın faydalı olacağını
+düşünüyorum.</p>
+<p><strong>Olgu</strong>: Gerçeklikteki nesnenin kendisidir.</p>
+<p><strong>Temsil</strong>: Gösteren veya gösterge, bir olgunun başka
+bir şey aracılığıyla ve belirli parametreler üzerinden gösterilmesi
+durumudur. Örneğin yazı, resim vb. Burada belki belirtmemiz gereken bir
+diğer nokta, temsilin genellikle gerçeklikten bağımsız ve kendisi de
+ayrı bir olgu olabileceğidir. Temsil ile olgu arasında doğrudan bir bağ
+olması zorunlu olmamakla beraber, genellikle olguya ait belirli
+parametreler üzerinden bir bağlantı kurulur.</p>
+<p>Bunu oldukça somut bir örnekle açıklayacak olursak, bir satranç
+oyununu oynayan A ve B kişilerini ele alalım. Satranç tahtasında A
+kişisi beyaz, B kişisi ise siyah taşlarla oynasın. A kişisi ile onu
+temsil eden beyaz renk arasında herhangi bir bağıntı olmak zorunda
+değildir. Nitekim, herhalde her satranç oyuncusu farklı oyunlarda hem
+beyaz hem de siyah taşlarla oynamıştır. Burada beyaz taşlar, A kişisinin
+o oyundaki temsilidir; ancak beyaz renk ile A kişisi arasında zorunlu
+veya doğal bir ilişki yoktur.</p>
+<p><strong>İmge</strong>: İmge ise olguya dair zihinde oluşan
+tezahürdür. İmge algısaldır ve değişiklik gösterebilir. Aynı olgu,
+farklı kişiler tarafından farklı şekillerde algılanabilir ve dolayısıyla
+farklı imgeler oluşturabilir.</p>
+<p>Daha çok felsefi ve linguistik bir tartışmanın konusu olan bu temaya
+birçok farklı yaklaşım dahil edilebilse de, konuyu benzer terminoloji ve
+problemler üzerinden ele alan iki kişiden bahsedebiliriz: Ferdinand
+Saussure <a href="#fn2" class="footnote-ref" id="fnref2"
+role="doc-noteref"><sup>2</sup></a> ve Ludwig Wittgenstein. <a
+href="#fn3" class="footnote-ref" id="fnref3"
+role="doc-noteref"><sup>3</sup></a></p>
+<p align="center">
+<img class="img40" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20250318-saussure_signified-signifiant.png" />
+<br/><br />
+<sub class="sub-num">Figür 2.</sub> <sub class="sub-desc"> Saussure,
+dilbilim alanında anlamın oluşumunu gösteren ve gösterilen kavramları
+üzerinden kuramsallaştırmıştır. </sub> <sub class="sub-year"> 1916.
+</sub>
+<sub class="sub-src">https://upload.wikimedia.org/wikipedia/commons/d/d6/Saussure_Signifie-Signifiant.png</sub>
+</p>
+<p>Düşünürler, belirtilen kavramlar arasındaki ilişkiyi birbirinden
+farklı şekillerde kurgularlar. Örneğin, olgudan temsile, temsilden
+imgeye hiyerarşik bir geçiş olduğunu iddia eden yaklaşımlar olduğu gibi,
+temsilin de başlı başına bir olgu, temsilin zihindeki karşılığının ise
+bir imge olduğunu savunan argümanlar vardır. Bu yazıda, daha karmaşık
+bir analiz gerektiren temsil kavramı, linguistik ve felsefi bir
+tartışmayı gerektirdiğinden içeriğin kısmen dışında bırakılmıştır. Bunun
+yerine, imge ve olgu gibi daha basit tanım kümeleri oluşturulabilecek
+kavramlara ve bunların gündelik hayatımızdaki izdüşümlerine
+odaklanılmıştır.</p>
+<p align="center">
+<img class="img60" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20250318-Las_Meninas_(1656)_by_Velazquez.jpg" />
+<br/> <sub class="sub-num">Figür 3.</sub>
+<sub class="sub-desc">Foucault, <em>The Order of Things</em> (1966) adlı
+eserinde Diego Velázquez’in <em>Las Meninas</em> (1656) tablosunu analiz
+ederek, görsel temsili geleneksel olarak yapılandıran hiyerarşik
+modellerin ve sınıflandırma sistemlerinin sorgulanması gerektiğini
+savunur. Tablo, yerleşik kategorileri pekiştirmek yerine, temsilin
+istikrarsızlığını ortaya koyar ve görsel bilginin düzenlenmesine ilişkin
+geleneksel yaklaşımlara bir eleştiri sunar.</sub> <sub class="sub-year">
+1966.</sub>
+<sub class="sub-src">https://upload.wikimedia.org/wikipedia/commons/f/f8/Las_Meninas_%281656%29%2C_by_Velazquez.jpg</sub>
+</p>
+<p>Peki, görece bariz görünen bu bilgi üzerine yazı yazılacak kadar
+önemli olan nedir? Kuramsal araştırmanın doğası gereği ortaya çıkan
+soyut bir bilgi gibi görünse de, imge ve olgu ayrımını yapabilmek ve bu
+iki kavram arasındaki ilişkinin türünü tanımlayabilmek, bize şaşırtıcı
+şekilde hem günlük hayatımızı hem de toplumsal ve çevresel açıdan daha
+adil ve ideal olanı inşa etme konusunda bazı düşünsel yapıtaşları
+sunabilir.</p>
+<p>Peki nasıl? Bu durumu açıklamak için ilk başta yüzen kavramların
+hatlarını, örnekler üzerinden biraz daha belirginleştirelim.</p>
+<h2 id="ayni-sorunsalin-farkli-disiplinlerdeki-yankilari">Ayni
+Sorunsalin Farkli Disiplinlerdeki Yankilari</h2>
+<p><strong>Bilgisayar Bilimi</strong></p>
+<p>İmge ve olgu arasındaki farkın dile getirilmesi, farklı disiplin ve
+bağlamlarda tekrar tekrar karşımıza çıkar. Örneğin, enformatik bilimi,
+bilgisayarlarda bilgiyi depolarken bunları her zaman aynı olan, açık
+veya kapalı bit birimleri ve bunların kombinasyonları şeklinde ifade
+eder. Bir bilgisayar bilimci, ifade edilen bilginin her zaman sembolik
+olduğunu bilir. Bu durum, nesne yönelimli programlamada da karşımıza
+çıkar.</p>
+<p>Bilgisayar biliminde veri yapıları, bir bilgi modelinin ikilik
+(binary) düzende nasıl temsil edileceğini belirleyen bir kurgu olarak
+tanımlanabilir. Sayılar ve karakterler gibi temel veri tipleri, herkes
+için ortak olan ve standartlaştırılmış temsillere sahip daha basit yapı
+taşlarıdır. Buna karşılık, programın ihtiyaçlarına göre şekillenen daha
+karmaşık veri yapıları, verinin nasıl algılandığı ve nasıl işlenmek
+istendiği doğrultusunda tasarlanan soyut, kurgusal yapılardır.</p>
+<p>Konu hakkında bilgisi olmayan okuyucular için yazıyı teknik olarak
+bulanıklaştırmak istemiyorum. Fakat buna, sezgisel güzel bir örnek
+olduğunu düşündüğüm Craig Larman’ın Applying UML and Patterns kitabını
+verebilirim. Kitap, her ne kadar felsefi bir çıktıdan ziyade doğrudan
+işlevsel temsil mekanizmalarına odaklansa da, farklı temsil
+mekanizmalarının olasılığına ve bu olasılıkların yarattığı fırsat ve
+kısıtlamalara değinmektedir.</p>
+<p align="center">
+<p><img class="img40" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20260316-applying_uml_and_patterns-18779749133.jpg" />
+<br/></p>
+<sub class="sub-num">Figür 4.</sub> <sub class="sub-desc"> Craig
+Larman’ın Applying UML and Patterns kitabının kapağı. Aynı olgunun
+farklı şekillerde temsil edilebilmesi ve yorumlanabilmesi, farklı temsil
+biçimlerinin sunduğu olanakların önemini vurgular. </sub>
+<sub class="sub-year"> 1997. </sub>
+<sub class="sub-src">https://m.media-amazon.com/images/I/71XTPbPx5jL._SL1500_.jpg</sub>
+</p>
+<p>Bu kurgular, farklı programlama paradigmaları içerisinde farklı
+biçimlerde modellenebilir ve her tasarım kendi içinde belirli avantajlar
+ve dezavantajlar barındırır. Sonuç olarak, verinin temsil biçimi, aynı
+zamanda onun nasıl düşünüldüğünü ve hangi bağlamda anlam kazandığını da
+belirler. Bu durumda imge, temsil biçimini şekillendirir.</p>
+<p><strong>Matematik</strong></p>
+<p>Bir başka bağlamda, belki de daha felsefi bir tartışma olan
+“matematik keşif midir yoksa icat mı?” sorusunu duymuş olabilirsiniz. Bu
+yazının amacı bu soruya bir yanıt aramak olmasa da, bu soru yazının ele
+aldığı konu bağlamında tartışılabilir. Nitekim soru, aynı zamanda
+matematiğin bir “imge” mi yoksa bir “olgu” mu olduğu şeklinde de
+sorulabilir.</p>
+<p>Bu denemede bu soruya doğrudan bir cevap verme amacı güdülmemektedir.
+Bununla birlikte, konuya dair açıklayıcı bir örnek sunduğunu düşündüğüm
+için metne dahil edilmiştir. Olgu tekil ve benzersizken, imge çoğul
+olabilir ve farklı biçimlerde ortaya çıkabilir. Bu durum bize çeşitli
+avantajlar sağlarken, aynı zamanda bizi belirli bir düşünce biçimine
+kanalize ederek sınırlayabilir. Ancak bu sınırlamalar her zaman açık ve
+görünür değildir.</p>
+<p>Matematik bize, temsil mekanizmaları aracılığıyla gerçekliği
+soyutlayarak zihnimizde modelleyebilme olanağı sağlar. Örneğin François
+Viète ve René Descartes başta olmak üzere onlarca matematikçi, bugünkü
+cebirsel gösterimlerin gelişimine katkı sağlamıştır. 16. yüzyıldan önce
+ancak geometrik olarak ifade edilebilen denklemler zamanla yazınsal
+formata dökülebilmiş, bu notasyon ise zihinsel algı gereksinimini devre
+dışı bırakarak kavramları kâğıt üzerinde belirli kurallarla
+soyutlanabilir hâle getirmiştir. <a href="#fn4" class="footnote-ref"
+id="fnref4" role="doc-noteref"><sup>4</sup></a> Bir zamanlar döneminin
+en yüksek seviyedeki matematikçilerinin uğraştığı denklemler, bu temsil
+mekanizmaları sayesinde bugün ortaokul-lise seviyesindeki öğrenciler
+tarafından çözülebilir olmuştur. Konuyla ilgili Veritasium kanalının
+hayali sayıların icadı üzerine güzel bir videosu var; izlemenizi tavsiye
+ederim. <a href="#fn5" class="footnote-ref" id="fnref5"
+role="doc-noteref"><sup>5</sup></a></p>
+<p align="center">
+<img class="img60" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20260310-geo_alg_rep.png" />
+<br/><br />
+<sub class="sub-num">Figür 5.</sub> <sub class="sub-desc"> Veritasium’un
+<em>How Imaginary Numbers Were Invented</em> videosundan bir kesit.
+Geçmişte geometrik olarak ifade edilen matematiksel yapılar, zamanla
+cebirsel gösterimler aracılığıyla belirli kurallar içerisinde temsil
+edilebilir hâle gelmiştir. Bu farklı temsil biçimi, aynı matematiksel
+olgunun daha soyut ve sistematik bir şekilde ele alınabilmesini mümkün
+kılmıştır. </sub> <sub class="sub-year"> 2021. </sub>
+<sub class="sub-src">https://youtu.be/cUzklzVXJwo?t=183</sub>
+</p>
+<p>Bir başka örnekte, Mathematica sisteminin ve Wolfram Language’in
+geliştiricisi olan Stephen Wolfram, matematiğin bir yönüyle “icat”
+olarak ele alınabileceğini öne sürmektedir. Matematik, doğruluğundan
+şüphe edilmeyen aksiyomların üzerine, yine doğruluğundan şüphe edilmeyen
+mantıksal çıkarımlar ve bu çıkarımlardan türeyen yapılar aracılığıyla
+inşa edilir. Bu bakış açısına göre, matematiğin ortaya koyduğu sonuçlar
+yalnızca keşfedilen gerçeklikler değil, aynı zamanda seçtiğimiz
+başlangıç kabullerinin doğal sonuçlarıdır.</p>
+<p>Wolfram’a göre, temel aldığımız aksiyom setlerini değiştirdiğimizde,
+aslında bambaşka matematiksel sistemler ve dolayısıyla bambaşka
+“matematiksel evrenler” inşa edebiliriz. Hangi yapıların var
+olabileceği, hangi problemlerin çözülebileceği ve hangi sonuçlara
+ulaşılabileceği, büyük ölçüde başlangıçta kabul ettiğimiz aksiyomlar
+tarafından belirlenir. Bu açıdan bakıldığında matematik, sabit ve tekil
+bir yapı olmaktan ziyade, farklı başlangıç kabulleri üzerinden inşa
+edilebilen sistemler bütünü olarak görülebilir. <a href="#fn6"
+class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> <a
+href="#fn7" class="footnote-ref" id="fnref7"
+role="doc-noteref"><sup>7</sup></a> Wolfram’ın bu perspektifinden
+bakıldığında, matematik bir olgudan ziyade bir imge olarak
+şekillenir.</p>
+<div class="quote-block">
+<div class="quote-main">
+<p>What we observe is not nature itself, but nature exposed to our
+method of questioning.</p>
+</div>
+<div class="quote-main">
+<p>Gözlemlediğimiz şey doğanın kendisi değil, doğanın bizim sorgulama
+yöntemimize kendini gösterme biçimidir.</p>
+</div>
+<div class="quote-cite">
+<p><span class="quote-author"> Werner Heisenberg. </span> <span
+class="quote-src hidden"> </span> <span class="quote-date"> 1927.
+</span></p>
+</div>
+</div>
+<p><strong>Sanat</strong></p>
+<p>İmge, olgu ve temsil arasındaki ilişki, sanatçıların da yoğun olarak
+ele aldığı bir konudur. Bu ayrım, temsil mekanizmalarına yüklediğimiz
+kabulün gücünü gösteren iyi bir örnek sunar.</p>
+<p>René Magritte’in çalışmaları bu bağlamda özellikle dikkat çekicidir.
+“Pipo” eserinde, aynı olguya dair farklı imgeler birbiriyle çelişir
+biçimde sunulur. Ancak burada önemli nokta, hem resmin hem de yazının
+yalnızca birer temsil olmasıdır. Pipoya dair resim de, yazı da olgunun
+kendisi değil; ona dair farklı temsil biçimleridir.</p>
+<p>Problem ise bireyin bu temsiller arasından hangisini “doğru” olarak
+benimsediği noktasında ortaya çıkar. Bu durumda bir trikotomi ile
+karşılaşırız: Yazı mı doğrudur, resim mi doğrudur, yoksa her ikisi de mi
+yanlıştır?</p>
+<p align="center">
+<img class="img40" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20250318-magritte_pipe.jpg" />
+<br/><br />
+<sub class="sub-num">Figür 6.</sub> <sub class="sub-desc"> René
+Magritte’in İmgelerin İhaneti adlı eseri. </sub> <sub class="sub-year">
+1929. </sub>
+<sub class="sub-src">https://en.wikipedia.org/wiki/File:MagrittePipe.jpg</sub>
+</p>
+<p>Magritte, bu meseleyi sanatı aracılığıyla bir tartışma alanı olarak
+ortaya koymuştur. Burada varılan nokta şudur: Seçtiğimiz imgeler, olguya
+ve gerçekliğe dair algımızı şekillendirir; bu algıların bütünü ise
+toplumumuzu, içinde bulunduğumuz yapılı çevreyi, dünya görüşümüzü ve
+dolayısıyla nasıl yaşadığımızı belirler. <a href="#fn8"
+class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
+<p>İmge ile olgu arasındaki ilişki, bir ya da birden fazla parametre
+üzerinden kurulabileceği gibi, hiçbir zorunlu bağa da dayanmayabilir.
+Yani imge ile olgu arasında doğrudan bir karşılık ilişkisi bulunması
+zorunlu değildir.</p>
+<p>Buradaki temel risk, imgenin bir manipülasyon ve kontrol aracı olarak
+kullanılabilmesidir. Çünkü imgeyi şekillendiren yapı, aynı zamanda
+düşünme biçimimizi de yönlendirebilir. Bu durum, bireyi var olmayan bir
+şeye inandırabilir, olasılık alanını daraltabilir ya da mevcut olmayan
+olasılıkların varlığına ikna edebilir.</p>
+<p>Toplumsal düzeyde ise imgelerin kabulü, yalnızca bireysel algıyı
+değil; o topluluğun içinde bulunduğu yapılı çevrenin nasıl evrileceğini
+de belirler. Bu ayrımın kuramsal çıktılarına değinmeden önce, gündelik
+yaşamda imgenin gücüne dair daha somut örnekler üzerinden örneklerimizi
+genişletebiliriz.</p>
+<h2 id="gundelik-hayati-kuran-imgeler">Gundelik Hayati Kuran
+Imgeler</h2>
+<p><strong>Reklamlar</strong></p>
+<p>Reklam, genel kabul gören tanımıyla, bir ürünün, hizmetin veya
+etkinliğin tanıtımı ve teşviki amacıyla gerçekleştirilen iletişim
+faaliyetleridir. Neoliberal yapının domine ettiği günümüz dünyasında
+reklam, neredeyse herkesin sürekli maruz kaldığı yaygın bir olgu hâline
+gelmiştir.</p>
+<p>Reklam üreticilerinin sıklıkla kullandığı tekniklerden biri,
+bireylerin düşünce yapıları içerisinde kendi deneyimleri ve duygularıyla
+ilişkilendirebilecekleri pozitif imgeler oluşturmaktır. Bu yöntemle ürün
+ya da hizmet, doğrudan özellikleri üzerinden değil, duygusal çağrışımlar
+ve kültürel imge setleri üzerinden anlamlandırılır. Böylece imge,
+algının kurucu bir bileşeni hâline gelir.</p>
+<p>Buna tarihsel olarak en bilinen örneklerden biri, De Beers’in 20.
+yüzyılın ortalarında, özellikle 1947 yılında başlattığı “A Diamond Is
+Forever” sloganıyla yürüttüğü kampanyadır. Bu kampanya, elmas ile
+“sonsuz aşk” kavramı arasında güçlü bir imgesel bağ kurarak elması
+yalnızca bir mücevher olmaktan çıkarıp evlilik ve bağlılık ritüelinin
+neredeyse zorunlu bir sembolüne dönüştürmüştür. Böylece ekonomik bir
+ürün, toplumsal bir norm ve duygusal bir zorunluluk gibi algılanmaya
+başlanmıştır.</p>
+<p align="center">
+<img class="img60" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20260308-de_beers_diamond.png" />
+<br/><br />
+<sub class="sub-num">Figür 7.</sub> <sub class="sub-desc"> De Beers
+reklam filmi. Elmasın “sonsuz aşk” ve evlilikle özdeşleştirilmesini
+sağlayan reklam kampanyasının, bir ürünün toplumsal ve duygusal bir
+imgeye dönüştürülmesine dair erken örneklerinden biri. </sub>
+<sub class="sub-year"> 1997. </sub>
+<sub class="sub-src">https://www.youtube.com/watch?v=8pU6WQXkiOU</sub>
+</p>
+<p>Nadirliği ve sertliği nedeniyle bir zamanlar oldukça değerli taşlar
+arasında kabul edilen elmaslar, Sanayi Devrimi’nin getirdiği teknolojik
+ve ekonomik imkânlarla birlikte 19. yüzyılda (özellikle 1870’lerden
+itibaren Güney Afrika’da büyük elmas yataklarının keşfedilmesiyle)
+sanıldığı kadar da nadir olmadığının anlaşılmasıyla yeni bir üretim ve
+dağıtım sürecine girmiştir. 20. yüzyılda ise sentetik elmas üretiminin
+mümkün hâle gelmesiyle birlikte, aslında nadirlik temelinde
+değerlendirildiğinde büyük ölçüde “istisnai değer” iddiasını kaybetmiş
+bir materyal hâline gelmiştir. <a href="#fn9" class="footnote-ref"
+id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
+<p>Buna rağmen elmas, değerini kaybetmek yerine daha da güçlenmiştir.
+Bunun temel nedeni, üretim ve dağıtımını kontrol eden yapıların,
+ekonomik tekelleşmenin yanı sıra başarılı bir imge yönetimi kurabilmiş
+olmalarıdır. Özellikle De Beers tarafından yürütülen reklam
+kampanyaları, elması yalnızca bir mineral olmaktan çıkarıp kültürel ve
+duygusal bir zorunluluk nesnesine dönüştürmüştür.</p>
+<p>Bu süreçte elmasın “nadirliği”, aşkın nadirliği ile; “sertliği” ise
+aşkın ve bağlılığın sonsuzluğu ile analojik olarak ilişkilendirilmiştir.
+Bu bağlantılar doğrudan değil, dolaylı ve duygusal imgeler üzerinden
+kurulmuş; böylece elmas yüzük, özellikle evlilik ritüelinde, neredeyse
+evrensel bir norm hâline gelmiştir.</p>
+<p>Sonuç olarak, günümüzde elmas ne gerçek anlamda nadir ne de özsel
+olarak benzersizdir. Ancak bu durum, onun toplumsal ve ekonomik değerini
+belirlemede belirleyici değildir. Asıl belirleyici olan, imgenin nasıl
+kurulduğu ve bu imgenin olguya dair algıyı nasıl şekillendirdiğidir. Bu
+da bizi önceki tartışmalara geri götürür: İmge ile olgu arasındaki
+ayrım, pratik dünyada çoğu zaman ikincil kalır; esas güç, imgenin üretim
+ve kabul mekanizmasında yatar.</p>
+<div class="quote-block">
+<div class="quote-main">
+<p>imagination rules the world.</p>
+</div>
+<div class="quote-main">
+<p>Dünyaya hükmeden hayal gücüdür.</p>
+</div>
+<div class="quote-cite">
+<p><span class="quote-author"> Napoléon Bonaparte </span> <span
+class="quote-src"> </span> <span class="quote-date"> </span></p>
+</div>
+</div>
+<p><strong>Para</strong></p>
+<p>Para kavramı da güncel bağlamda imge ile olgu arasındaki farkın güçlü
+bir örneği olarak ele alınabilir. Değişim aracı olarak para, farklı
+değerlerle takas edilebilen ortak bir ölçüt olarak kurgulanmış, temelde
+ise toplumsal bir uzlaşıya dayanan yapay bir sistemdir. <a href="#fn10"
+class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a>
+Bu özellikler, paranın fiziksel varlığından çok, onun temsil ettiği
+“değer imgesi”nin güvenilirliği ile ilgilidir. Yani para, kendi başına
+değeri olan bir nesne değil; değer kavramına dair ortak bir imgenin
+somutlaşmış hâlidir. Bu anlamda para, fiziksel bir nesneden ziyade
+kurgusal bir değer temsilidir.</p>
+<p>Dahası, paranın kendisi zaten bir değer imgesiyken, zamanla bu
+imgenin taşıması beklenen temel özellikleri bile taşımaktan vazgeçerek
+ikinci bir soyutlama katmanına geçmiştir. Fiziksel bir obje olarak
+düşünüldüğünde, ortak bir ticaret aracında aranan bazı temel özellikler
+öne çıkar: dayanıklı olması, zaman içinde bozulmaması, zararlı olmaması
+(örneğin radyoaktif ya da kimyasal açıdan risk taşımaması), kolayca
+temin edilememesi ve en önemlisi sahteciliğe karşı dirençli olması. <a
+href="#fn11" class="footnote-ref" id="fnref11"
+role="doc-noteref"><sup>11</sup></a> Altın, bu özellikleri büyük ölçüde
+taşıdığı için uzun yıllar boyunca uygun bir ticaret metası olarak
+kullanılmış; günümüzde ise yerini madeni para, banknot ve dijital para
+biçimlerine bırakmıştır. Ancak çeşitli sahteciliği önleyici süreçlerden
+geçirilse ve üretimi kontrollü şekilde yapılsa da, günümüz para
+sisteminin fiziksel karşılığı büyük ölçüde kâğıt ve düşük değerli
+metallerden oluşmaktadır — yani olgunun kendi özellikleri değil, olgu
+üzerine inşa edilmiş bir imgenin imgesi geçerlidir artık. Bu
+çıpasızlaşmanın tarihsel dönüm noktası 15 Ağustos 1971’de yaşanmıştır:
+ABD Başkanı Richard Nixon, doların altına dönüştürülebilirliğini askıya
+alarak Bretton Woods sistemini fiilen sona erdirmiş, “geçici” olarak
+sunulan bu karar hiçbir zaman geri alınmamıştır. <a href="#fn12"
+class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a> O
+andan itibaren dolar — ve onu izleyen diğer başlıca para birimleri —
+herhangi bir fiziksel metaya bağlı olmaktan çıkmış, tamamen güvene
+dayalı bir sisteme dönüşmüştür. Bu kopuş paranın, artık imgenin taşıması
+beklenen son fiziksel referanstan da arınarak salt bir güven ilişkisine
+indirgendiğinin resmi kabulüdür.</p>
+<p>Bu imgeleşme çeşitliliğine dair bir başka çarpıcı örnek de kripto
+paralardır. Kripto paralar, klasik anlamda değeri kendinde tutan bir
+meta olarak değil, bireyler arası değer transferlerini değiştirilemez
+biçimde kaydeden dağıtık bir defter (ledger) sistemi olarak
+kuramsallaştırılmıştır. <a href="#fn13" class="footnote-ref"
+id="fnref13" role="doc-noteref"><sup>13</sup></a> Nitekim iktisatçı
+Felix Martin, parayı tarih boyunca bir emtia değil “toplumsal olarak
+yaratılmış, devredilebilir bir kredi sistemi” olarak okumanın daha
+isabetli olduğunu savunur; <a href="#fn14" class="footnote-ref"
+id="fnref14" role="doc-noteref"><sup>14</sup></a> bu çerçevede Bitcoin,
+değeri kendinde barındırmayan ama bir kayıt/uzlaşı ağı üzerinden değer
+üreten sistemlerin güncel bir uzantısı olarak görülebilir. Bitcoin’in
+kendi teknik temelinde de bu okuma açıkça görülür: sistem, güvenilir bir
+üçüncü tarafa (bankaya) ihtiyaç duymadan, işlemlerin kriptografik olarak
+zincirlenmiş bir kayıt üzerinde doğrulanmasına dayanır — yani “değer”
+değil, “değerin devrine dair uzlaşılmış kayıt” esastır. Bu açıdan kripto
+para, imgenin fiziksel çıpadan koptuktan sonra ulaştığı en radikal
+noktayı temsil eder: artık ortada ne bir meta ne de bir banknot vardır,
+yalnızca dağıtık bir ağın üzerinde varlığını sürdüren, matematiksel
+olarak doğrulanmış bir güven kaydı vardır.</p>
+<p align="center">
+<img class="img60" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20260313-evolution_of_money1643723849304.png" />
+<br/><br />
+<sub class="sub-num">Figür 8.</sub> <sub class="sub-desc"> Takas
+Sisteminden Kripto Paraya: Paranın Evrimi. Ankur Sinha. </sub>
+<sub class="sub-year"> 2022. </sub>
+<sub class="sub-src">https://www.linkedin.com/pulse/from-barter-crypto-evolution-money-ankur-sinha/</sub>
+</p>
+<p>Dahası, farklı ülkelerin para birimleri arasında birimsel olarak
+büyük değer farklılıkları bulunması da bu göreliliği doğrular
+niteliktedir: para, mutlak ve evrensel bir değer olmaktan çok, toplumsal
+ve ekonomik uzlaşıya dayalı göreli bir sistemdir. Sonuç itibariyle
+paranın değerini yaratan şey, insanların o metaya dair zihinlerinde
+taşıdıkları ortak güven hissi, yani imgenin kendisidir. Ne var ki bu
+imge, olgunun kendisinden çok daha büyük bir soyut yapıyı gerçekliğe
+izdüşürür — tıpkı fiziksel bir gerçekliği açıklamak için dalga
+fonksiyonlarında gerçekte var olmayan karmaşık sayıları kullanmamız
+gibi.</p>
+<p align="center">
+<img class="img80" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20260310-money.png" />
+<br/><br />
+<sub class="sub-num">Figür 9.</sub> <sub class="sub-desc"> Paranın
+çeşitli biçimleri. </sub> <sub class="sub-year"> </sub>
+<sub class="sub-src">https://p.turbosquid.com/ts-thumb/N4/nYWscS/GhlisZ8D/septimcoinsfinalrender5/png/1380723897/1920x1080/fit_q87/8b309a29550aee0c247f3424b9205b36c47f59d1/septimcoinsfinalrender5.jpg</sub>
+<sub class="sub-src">https://www.ihath.com/wp-content/uploads/2019/04/money-2-1024x549.png</sub>
+<sub class="sub-src">unknown</sub>
+</p>
+<p>Peki bir para biriminin veya para sisteminin değerli olduğuna kim,
+nasıl karar verir? Temelde bu durum, insanlar ve organizasyonlar
+tarafından sahip olunan politik ve ekonomik güç ile birlikte, belirli
+bir para biriminin “değerli” olduğuna dair oluşan ortak imge üzerinden
+şekillenir.</p>
+<p>Bu gücün en somut göstergesi, uluslararası ticaretin ve rezervlerin
+hangi para birimi üzerinden yürütüldüğüdür. Örneğin dolar, II. Dünya
+Savaşı sonrası kurulan Bretton Woods düzeninden bu yana, salt ABD’nin
+ekonomik büyüklüğünden değil, aynı zamanda askeri, siyasi ve kurumsal
+gücünün dünya çapında yarattığı “güvenilirlik imgesi”nden ötürü rezerv
+para statüsünü korumuştur.1 Bir ülkenin ordusu, diplomatik ağı, merkez
+bankasının bağımsızlığı algısı ya da hukuk sisteminin öngörülebilirliği
+— bunların hiçbiri parasal bir “olgu” değildir, ama hepsi o paraya
+duyulan ortak güvenin, yani imgenin, inşasına katkıda bulunur. <a
+href="#fn15" class="footnote-ref" id="fnref15"
+role="doc-noteref"><sup>15</sup></a></p>
+<p>Bu imgenin kurumsallaşmış hali, kredi derecelendirme kuruluşlarında
+(Moody’s, S&amp;P, Fitch) somutlaşır: bu kuruluşlar bir ülkenin ya da
+para biriminin “ne kadar güvenilir” olduğuna dair bir puanlama yaparak,
+aslında ölçülemeyen bir güven duygusunu ölçülebilir bir olguymuş gibi
+sunarlar. <a href="#fn16" class="footnote-ref" id="fnref16"
+role="doc-noteref"><sup>16</sup></a> Ancak bu derecelendirmelerin
+kendisi de nihayetinde bir uzlaşıdan, yani piyasa aktörlerinin o
+kuruluşa duyduğu inançtan ibarettir — imgenin imgesi, bir kez daha.</p>
+<p>İmgenin ne denli kırılgan bir zemine oturduğunu gösteren en çarpıcı
+örneklerden biri de 1992’de yaşanan “Kara Çarşamba” olayıdır: yatırımcı
+George Soros’un önderliğindeki spekülatif hareket, İngiliz sterlini için
+piyasada oluşan güven imgesini birkaç saat içinde çökertmiş ve Birleşik
+Krallık’ı Avrupa Döviz Kuru Mekanizması’ndan çıkmaya zorlamıştır.3
+Burada hiçbir fiziksel olgu değişmemiştir — ülkenin altın rezervi,
+üretim kapasitesi ya da nüfusu aynı kalmıştır — değişen yalnızca,
+milyonlarca aktörün zihninde o para birimine dair taşıdığı ortak güven
+imgesidir. <a href="#fn17" class="footnote-ref" id="fnref17"
+role="doc-noteref"><sup>17</sup></a> Bu da göstermektedir ki parasal
+değer, büyük ölçüde tarihsel, siyasi ve toplumsal bir inşadır; olgudan
+çok, olgu üzerine inşa edilmiş kolektif bir inanç sistemidir.</p>
+<p align="center">
+<img class="img60" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20260805-somali_hyperinfilation.jpg" />
+<br/><br />
+<sub class="sub-num">Figür 10.</sub> <sub class="sub-desc"> Somali’deki
+hiperenflasyon, para biriminin değerini dramatik biçimde kaybetmesine
+neden oldu. </sub> <sub class="sub-year"> 2018. </sub>
+<sub class="sub-src">https://images.moneycontrol.com/static-mcnews/2018/09/Somali_5.jpg</sub>
+</p>
+<p>Burada ortaya çıkan kabul, yani imgesel yapı, dikkatle tasarlanmış
+bir kâğıt parçasından ibaret olan fiziksel olgudan çok daha güçlü bir
+değer üretir. Böylece imge, somut nesnenin kendisinden bağımsızlaşarak,
+onun algılanan değerini belirleyen asıl faktöre dönüşür.</p>
+<p>Konuyu daha fazla dağıtmamak ve sizi yormamak adına, bu örneklerin
+ana fikri aktarmak için yeterli olduğunu düşünerek burada
+sonlandırıyorum. Ancak ilginizi çektiyse, imge ve olgu ilişkisinin ele
+alındığı dikkat çekici birkaç örneği yazının sonunda bulabilirsiniz.</p>
+<p align="center">
+<img class="img60" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20260313-sx4zpHI0-600x338.jpg" />
+<br/><br />
+<sub class="sub-num">Figür 11.</sub> <sub class="sub-desc"> Prestige
+filminde Alfred Borden’ın ‘Kuş Numarası’. </sub> <sub class="sub-year">
+2006. </sub>
+<sub class="sub-src">https://whatculture.com/film/10-even-more-movies-with-ridiculously-subtle-foreshadowing?page=9</sub>
+</p>
+<div class="quote-block">
+<div class="quote-main">
+<p>The secret impresses no one. The trick you use it for is
+everything.</p>
+</div>
+<div class="quote-main">
+<p>Sır kimseyi etkilemez. Onu kullandığın numara her şeydir.</p>
+</div>
+<div class="quote-cite">
+<p><span class="quote-author"> Alfred Borden. </span> <span
+class="quote-src"> Prestige. </span> <span class="quote-date"> 2006.
+</span></p>
+</div>
+</div>
+<h2 id="imgenin-politik-mimarisi">Imgenin Politik Mimarisi</h2>
+<p>Bu noktaya kadar ele alınan örnekler, imgenin yalnızca soyut bir
+kavram olmadığını; aksine ekonomik, toplumsal ve kültürel yapıları
+doğrudan şekillendiren etkin bir unsur olduğu konusunda sizi kısmen ikna
+edebilmiş olmayı umuyorum.</p>
+<p>Asıl konuya geri dönecek olursak, varoluştaki olgulara dair
+yarattığımız imgeler bireysel algımızı şekillendirir. Bu algıların
+zamanla ortaklaşması ve genişlemesi (yani kabullerimiz) içinde
+yaşadığımız toplumun, yapılı çevrenin ve genel dünya tasavvurumuzun
+nasıl kurulacağını belirler.</p>
+<p>Bununla birlikte, imge ile olgu arasındaki ilişkinin zorunlu
+olmaması, imgelerin ve dolayısıyla onların ürettiği gerçeklik algısının
+manipüle edilmesine ve kontrol edilmesine de imkân tanır. Bu durumun bir
+örneğinini, carpici oldugunu ve ogrenimini gordugum mimarlık eğitimim
+boyunca Quasimodo üzerinden ele alınan ve farklı bağlamlarda tekrar eden
+bir ornek olay üzerinden açıklamak istiyorum.</p>
+<p>Her canlı, içinde doğduğu ve yaşadığı çevreyi bir şekilde kullanır;
+ancak bazı türler bu çevreyi kendi yaşam koşullarını daha ideal hale
+getirmek amacıyla yeniden şekillendirir. Bunu bir örümceğin ağ örmesi ya
+da bir kuşun yuva yapması gibi örneklerle açıklayabiliriz.</p>
+<p>İnsan ise sahip olduğu organizasyonel karmaşıklık ve bilişsel
+kapasite sayesinde, bu çevresel dönüşümü bildiğimiz canlılar arasında en
+büyük ölçekte ve en yüksek etkiyle gerçekleştirebilendir.</p>
+<p>Bu eylemi insan toplumlarında gerçekleştiren rollerden biri de
+mimardır. Mimar, yapılı çevredeki dönüşümü; kullanıcı beklentileri,
+doğal çevreye etkiler, ışık, hava ve su kontrolü, toplumsal fayda,
+ulaşım, estetik, yaratıcılık, organizasyonel düzenleme, ekonomik etkiler
+ile sosyal ve politik çıktılar gibi hem doğrudan gözlemlenebilir hem de
+kimi zaman varsayımsal birçok parametreyi göz önünde bulundurarak
+yönetir.</p>
+<p>Bu çok katmanlı değerlendirme sürecinde amaç, gerçekleştirilen
+değişimin olası faydasını en üst düzeye çıkarmaktır.</p>
+<p>Kurumsallaşmış eğitimde kabul gören düşünceyi kabaca ifade edersek,
+mimarın bir rol olarak meşruiyeti; yalnızca bir yapıyı veya yapılı
+çevreyi tasarlayabilmesinden değil, bu tasarımın yaratacağı etkileri
+bütüncül bir şekilde öngörebilmesi ve buna dair gerekçeler
+üretebilmesinden gelir. Yani mimar, mevcut çevresel duruma
+gerçekleştireceği müdahale ile sağlayacağı faydaya ilişkin nedenler
+sunabilen kişidir.</p>
+<p>Bu gerekçelendirme çabası doğrultusunda, hem mimarlık eğitiminde hem
+de yapılı çevre üretiminde, bir yapı çoğu zaman somut bileşenlerinin
+(duvar, kolon, beton, pencere vb.) ötesinde, daha soyut kavramlar ve
+nitelikler üzerinden tanımlanır. Özgürlük, geçirgenlik,
+sürdürülebilirlik, yenilik gibi kavramlar neredeyse her tasarımın
+söylemsel temelini oluşturur.</p>
+<p>Bu yaklaşımda tasarım, fiziksel nesnelerin doğrudan üretiminden
+ziyade, kavramsal bir zeminde kurulur; yapı, bu kavramsal çerçeve
+üzerinden gerekçelendirilir. Sonuçta ise, başlangıçta ortaya konan
+kavramların mekânsal ve deneyimsel olarak mimari üzerinde temsil
+edilmesi ve yaşantıya dönüşmesi beklenir.</p>
+<p>Böylece, nedenselliği kuran kavramlar kümesi ile üretilen mimarlık
+arasında bir olgu–temsil–imge ilişkisi ortaya çıkar.</p>
+<p>Klasik bir örnek olarak, genelde mimarlık eğitimi almamış kişiler
+arasında barok saraylar ya da postmodern organik mimari,
+alışılagelmişten farklılığı nedeniyle “iyi mimari” olarak
+sınıflandırılır. Bu yargıya varılmasındaki en büyük girdi, söz konusu
+yapının sıradışılığı ve bir biblo gibi göze hitap eden varoluşudur. Bu,
+mimarinin zihnimizde oluşturduğu imgeyi ve bu imge üzerinden vardığımız
+yargıyı belirler.</p>
+<p>Fakat mimarlık, yalnızca ilginç bir form yaratmaktan fazlasıyla
+mükelleftir. Baştaki tanıma dönecek olursak, mimari; yapılı çevrenin
+canlının çıkarları doğrultusunda değiştirilmesi, dolayısıyla hayati bir
+düzenleme işlevi görmesi nedeniyle kaçınılmaz olarak politiktir. Bu
+noktada, sıradışılık ve formal yaratıcılık, mimari kaliteyi tanımlamak
+için tek başına yetersiz kalır.</p>
+<p>Bu noktada, sıradışılık ve formal yaratıcılık, mimari kaliteyi
+tanımlamak için tek başına yetersiz kalır. Zira mimarlığın sunduğu
+nedensellik, kişisel zevklerin ötesinde olmalıdır ki objektif bir
+varoluş sergileyebilsin; aksi halde mimari, öznel beğenilerin
+meşrulaştırılmasından ibaret bir söyleme indirgenir.</p>
+<p>Bu durumu daha derinlemesine incelemek gerekir: ancak zihinsel
+imgeden temsile, temsilden de temsil edilen olguya ulaştığımızda
+mimariyi doğru biçimde yorumlayabiliriz.</p>
+<p align="center">
+<img class="img60" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20250320-duck_and_decorated_shed.png" />
+<br/><br />
+<sub class="sub-num">Figür 12.</sub> <sub class="sub-desc"> Robert
+Venturi, Denise Scott Brown ve Steven Izenour, Learning from Las Vegas
+adlı eserlerindeki mimari örnekler üzerinden, imge ile gerçekliğin
+birbiriyle tutarlı olması gerektiği yönündeki modernist fikri reddeder.
+İmgenin algıyı nasıl önceleyip şekillendirebileceğine dair yaptıkları bu
+analiz, postmodern mimarlık teorisinin temellerinden birini oluşturur.
+Ördek ve süslenmiş baraka (duck and decorated shed) </sub>
+<sub class="sub-year"> 1972. </sub>
+<sub class="sub-src">https://99percentinvisible.org/wp-content/uploads/2016/08/duckandds.png</sub>
+</p>
+<p>Örneğin bir saray, otoriteye ait bir yapıdır. Otorite sarayı
+yaptırırken mekânsal ihtiyaçtan ziyade gösterişi önceliklendiriyorsa,
+buradaki kaygı, gücün eleştirilmesinden ziyade saygı gördüğü bir
+toplumda güç gösterisi yapma amacı taşır. Paralel olarak, durumun
+ekonomik ve emek maliyeti, insanların hayat kalitesinden ziyade güçlünün
+gücünü muhafaza etme gayesine kayar.</p>
+<p>Sonuç itibariyle, sarayın temsil ettiği olgu, yapılı çevrenin asıl
+amacı olan bütüncül faydadan uzaklaşarak, bireysel fayda gayesi üzerinde
+şekillenir. Yani mimarinin temsili, otoritenin gücünü yansıtmaktır; bu
+olgu, otoriteye yakınsar. Despot bir yönetimin gücünü yansıtmaya
+çalıştığı yapı, imgeden olguya doğru bakmaya başladığınızda acınası
+görünür. Eğer siz bu toplumun bir parçasıysanız, o sarayın varlığı sizin
+hayat kalitenizi artırmaz; aksine, hayat kalitenizin düşmesinin sebebi
+olarak var olur.</p>
+<p>Bugün her ne kadar eskinin sarayları olmasa ya da azalmış olsa bile,
+aslında aynı işlevi üstlenen farklı yapılar görebiliriz. Neoliberal
+sistemin tahakküm kurduğu günümüz ideolojik yapısında, starchitect’ler
+karşımıza; ödüllerle pohpohlanan, otoritelerce “iyi mimarlık” olarak
+etiketlenen, ün kazanmış “deha” mimarlar olarak çıkar.</p>
+<p>Bu mimarların yapılarını incelediğimizde ise gördüğümüz şey, gerçek
+anlamda bir yaşamı tasarlayan bireylerden ziyade, var oldukları toplumda
+görülmemiş bir şeyi sunarak, ben-merkezci bir biçimde etkileyici olma
+çabasındaki yapılardır. Bu durum, teknolojik imkânların elvermesiyle
+birlikte eski toplumsal yapıların değişmesinin bir sonucudur.</p>
+<p>Fakat mimarinin ne olduğuna soyut anlamda baktığımızda, yapılanın
+eskinin sarayları ile aşağı yukarı aynı olduğu görülür: işlevsel
+olmaktan ya da yeni bir toplumsal yapı sunmaktan ziyade, etkileyici olma
+gayesi göze çarpar. Neoliberal dönemin “iyi” olarak sunulan mimarlığı,
+aslında geçmişin barok saraylarından çok da farklı değildir.</p>
+<p>Benzer şekilde, günümüzde bir zamanlar kazanılmış sosyal hakların
+erozyona uğraması ve toplumsal refah dağılımının giderek kötüleşmesi de
+bu önermeyi destekler; nitekim World Inequality Report 2022 <a
+href="#fn18" class="footnote-ref" id="fnref18"
+role="doc-noteref"><sup>18</sup></a> verilerine göre dünya nüfusunun en
+yoksul yarısının küresel gelirden aldığı pay bugün, Batı ülkeleri ile
+sömürgeleri arasındaki büyük ayrışmanın henüz gerçekleşmediği 1820
+yılındaki payının yaklaşık yarısı kadardır — yani küresel eşitsizlik, on
+dokuzuncu yüzyıl başındaki düzeye, hatta ötesine geri dönmüş durumdadır.
+Neoliberal düşünce yapısı, eski düzeni yeni formlarla yeniden
+kurgulamıştır. Bu perspektiften bakıldığında, yaratılan mimari,
+neoliberal dünyanın saraylarıdır.</p>
+<p align="center">
+<img class="img100" src="https://media.archrium.net/images/blog/20230203-imge_ve_olgu/20260805-baroque_and_postmodern.png" />
+<br/><br />
+<sub class="sub-num">Figür 13.</sub> <sub class="sub-desc"> Sol:
+Augustusburg Şatosu’nun Büyük Merdiveni, Brühl (yaklaşık 1740’lar);
+1725-1768 yılları arasında inşa edilen şato kompleksinin bir parçası.
+Sağ: Guggenheim Müzesi Bilbao (1997), Frank Gehry tarafından tasarlandı.
+Aralarında neredeyse üç yüzyıl olmasına rağmen, her iki yapı da
+zorunluluğun değil, temsilin mimarisi olarak okunabilir. Barok saray,
+gösteri aracılığıyla mutlak monarşinin otoritesini somutlaştırırken;
+Guggenheim, günümüz neoliberal düzeninin ikonikliğe ve sembolik
+sermayeye yönelik arayışını örnekler. Biçimsel farklılıklarına rağmen,
+her ikisi de işlevsellik ya da toplumsal ilerleme yerine güç ve
+prestijin iletilmesini önceliklendirir; bu da mimarlığın, egemen
+toplumsal düzenlerin kendini meşrulaştırdığı bir araç olarak işlemeye
+devam ettiğini düşündürür. </sub> <sub class="sub-year"> Tarih
+belirtilmemiş. </sub>
+<sub class="sub-src">https://kulturkenner.de/en/artikel/schloss-augustusburg-und-falkenlust-bruhl–2</sub>
+<sub class="sub-src">https://www.re-thinkingthefuture.com/wp-content/uploads/2020/09/A1755-10-Famous-examples-of-Post-Modern-Architecture.jpg?w=999</sub>
+</p>
+<p>Yapılı çevre politik olduğu için, aynı zamanda içinde bulunduğu
+toplumun algı ve kabullerinin bir eseridir. Üzerimizde etkili olan
+imgelerin manipüle edilmesi, başkalarının bizi kontrol edebilmesine yol
+açar. Dolayısıyla, imge ile algı arasındaki bağımsızlığın —yani birinin
+diğerini zorunlu olarak belirlemediğinin— ayrımını yapabilmek
+önemlidir.</p>
+<p>Konudan sapmadan geri dönecek olursak, yaşadığınız mekânlarda
+gördüğünüz ve yalnızca farklılığı ile ilginçliği üzerinden
+değerlendirdiğiniz mimari ve mekânlar, aslında o mekânlara dair birer
+imgedir. Daha derin bir okuma yaparak olgunun ne olduğunu anlamak,
+mimariyi daha derinlemesine incelemeyi ve okumayı gerektirir. Bu da onu
+yaratan ve politikadan bağımsız olmayan ilkelere bağlıdır.</p>
+<p>Mimarlık sadece görünüm veya keyifli görünen mekânlarla ilgili
+değildir. Mimarlık kaçınılmaz olarak politiktir; <a href="#fn19"
+class="footnote-ref" id="fnref19" role="doc-noteref"><sup>19</sup></a>
+<a href="#fn20" class="footnote-ref" id="fnref20"
+role="doc-noteref"><sup>20</sup></a> <a href="#fn21"
+class="footnote-ref" id="fnref21" role="doc-noteref"><sup>21</sup></a>
+toplumun kullanacağı mekânları politikalar, ihtiyaçlar, sosyoloji,
+ekonomi, teknoloji, temel bilimler, geometri, matematik ve sanatsal
+yaratıcılık ile şekillendiren, içine sınırsız faktör ve parametrenin
+dâhil edilebileceği ve sonunda toplumun yaşayış şeklini
+belirleyen/değiştiren çok boyutlu bir kavramdır.</p>
+<p>Mevcut otoritenin takdiriyle, kendisine güç verilerek görevlendirilen
+kimselerin ürettiği mekânlar, mimarlığın yoksunluğunu değil, o mekânları
+yaratan ve kullanan toplumun çarpıklığını gösterir. Bunu bir başka ve
+daha yalın örnekle açıklayacak olursak: kral, kralın gerekliliğine ikna
+olmuş insanların kolektif bilinciyle var olur. Olgu ile imge arasındaki
+farka dair farkındalık, bizde eleştirel düşünceyi tetikler. o ## Hayal
+Etme Kapasitesi</p>
+<p>Sonuç olarak, imge ile olgu arasındaki ayrımı kavramak, yalnızca bir
+algılama farkını anlamaktan ibaret değildir; aynı zamanda gerçekliği
+nasıl kurduğumuzu ve ona nasıl yaklaştığımızı sorgulamanın temellerinden
+biridir.<a href="#fn22" class="footnote-ref" id="fnref22"
+role="doc-noteref"><sup>22</sup></a> Algıladığımız dünya, her zaman
+doğrudan ve nesnel bir gerçekliğin yansıması değildir; kültürel,
+toplumsal ve zihinsel süreçler aracılığıyla anlamlandırılmış bir
+gerçekliktir.</p>
+<p>Bu farkındalık, eleştirel düşünce gibi daha derin bir kavrayışa zemin
+hazırlar. Çünkü ancak gördüğümüz ile gerçekten var olan arasındaki
+mesafeyi fark ettiğimizde, içinde bulunduğumuz koşulları sorgulayabilir,
+görünür olanın ardındaki ilişkileri okuyabilir ve alternatif
+olasılıkları düşünebiliriz. Böylece gerçekliği değişmez bir durum olarak
+kabul etmek yerine, tarihsel ve toplumsal olarak şekillenmiş bir yapı
+olarak değerlendirebiliriz.</p>
+<p>Ernst Bloch’un ifade ettiği gibi: <strong>“En trajik kayıp, güven
+duygusunu yitirmek değildir; asıl trajedi, dünyanın başka türlü
+olabileceğini düşleyebilme yetisini kaybetmektir.”</strong> <a
+href="#fn23" class="footnote-ref" id="fnref23"
+role="doc-noteref"><sup>23</sup></a> Gerçekliğin kurgusal ve değişebilir
+yönünü kavramak, yalnızca mevcut olanı eleştirmemizi değil, henüz var
+olmayanı hayal edebilmemizi de mümkün kılar.</p>
+<p>Bu nedenle eleştirel düşünce, yalnızca yanlışları tespit etme aracı
+değil; yeni ihtimalleri görebilme ve onları gerçekleştirebilme
+kapasitesidir. İmge ile olgu arasındaki ayrımı fark etmekle başlayan bu
+süreç, bireyin kendi algılarını, arzularını ve içinde yaşadığı dünyayı
+yeniden değerlendirebilmesine olanak sağlar. Sonuçta özgürleşme,
+yalnızca mevcut gerçekliği anlamaktan değil, onun farklı biçimlerde var
+olabileceğini hayal edebilmekten geçer.</p>
+<p>İçinde bulunduğumuz dünyada alıştığımız, normal ve olağan kabul
+ettiğimiz şeylerin aslında başka türlü de olabileceğini fark etmek,
+mevcut koşullarımıza daha geniş bir ölçekten ve farklı bir gözle
+bakabilmeyi gerektirir. Eleştirel düşünce, tam da bu bakışı mümkün kılan
+araçtır: içinde yaşadığımız algısal gerçekliğin kabuğunu kırmanın, belki
+de tek yoludur. Bu kabuğun nasıl kırılabileceği ise başlı başına bir
+yazının konusu.</p>
+<h3 id="section"></h3>
+<blockquote>
+<p><strong>Appendix</strong></p>
+<ol type="1">
+<li>İmge–olgu probleminin örnekleri: Felsefi tartışma ve sinema</li>
+</ol>
+<ul>
+<li>Yirminci yüzyıl filozoflarının ele aldığı sorulardan biri, imgelerin
+gerçekliği yalnızca temsil mi ettiği, yoksa onu doğrudan şekillendirip
+şekillendirmediğidir. Bu soru popüler kültürde de sıkça işlenmiştir; en
+dikkat çekici örneklerden biri 1990’ların filmi The Matrix’tir.</li>
+</ul>
+<ol start="2" type="1">
+<li>İmge–olgu probleminin örnekleri: Fizik</li>
+</ol>
+<ul>
+<li>Fizik, içinde yaşadığımız gerçekliğin işleyişine dair bir model
+(temsil) kümesi olarak okunabilir. Formüllerimize dahil ettiğimiz
+parametre sayısı arttıkça ve tanımladığımız olgulara ne kadar
+derinlemesine baktığımıza bağlı olarak, temsilimiz gerçekliğe daha da
+yaklaşır.</li>
+</ul>
+<ol start="3" type="1">
+<li>İmge–olgu probleminin örnekleri: The Elder Scrolls — Değiştirme
+(Alteration) ve Yanılsama (Illusion)</li>
+</ol>
+<ul>
+<li>The Elder Scrolls oyun evrenindeki Değiştirme ve Yanılsama büyü
+okulları arasındaki ayrım, imge ile olgu arasındaki ilişkiyi anlamak
+için işlevsel bir örnek sunar. Değiştirme, gerçekliğin altında yatan
+koşulları doğrudan etkilerken; Yanılsama, gözlemcinin gerçekliği
+algılama biçimini değiştirir. Bu ayrım, olgunun kendisini değiştirmek
+ile olgunun deneyimlendiği imgeyi değiştirmek arasındaki farkı
+somutlaştırır.</li>
+</ul>
+<ol start="4" type="1">
+<li>İmge–olgu probleminin örnekleri: Sayısal Temsil Sistemleri ve
+Rasyonelleştirme</li>
+</ol>
+<ul>
+<li>İstatistikler, okul notları, sıralamalar ve neredeyse her şeyi
+sayılara indirgeyerek rasyonelleştirme çabamız bu problemin bir parçası
+olarak okunabilir. <strong>Sayısal temsil sistemleri</strong>,
+gerçekliğin bir yönünü yapılandırılmış ve ölçülebilir bir biçimde temsil
+etmek için kurgulanır. Ancak böyle bir temsil, tasvir ettiği gerçeklikle
+yakından özdeşleştiğinde, sistemdeki kusurlar ve boşluklar tespit edilip
+istismar edilebilir hale gelir. Bu da temsil ile gerçeklik arasında
+özellikle ilginç bir ilişki doğurur: <strong>temsil, gerçekliği yöneten
+bir sisteme dönüştüğünde, temsili manipüle etmek gerçekliğin kendisini
+manipüle etmenin bir yolu haline gelebilir</strong>.</li>
+<li>Bu, yolsuzluğu düşünmenin de faydalı bir yoludur. Kurumsal kararlar
+sayısal ve biçimsel sistemler —notlar, istatistikler, sıralamalar,
+puanlar, yeterlilikler ya da diğer ölçülebilir göstergeler— aracılığıyla
+alındığında, temsil, tasvir etmesi amaçlanan olgudan daha önemli hale
+gelebilir. Temsildeki zayıflıkları istismar etmek, böylece gerçek
+dünyada etkiler üretebilir.</li>
+<li>Bu konu, özellikle not alma sistemleri, yayıncılık, notlandırma ve
+bilginin niceliksel hale getirilmesiyle ilişkili olarak daha ayrıntılı
+bir incelemeyi hak ediyor; bu yüzden ayrı bir yazıya saklanmıştır.</li>
+</ul>
+</blockquote>
+<style>
+
+    .hidden {
+        width: 0;
+        height: 0;
+        visibility: hidden;
+    }
+
+    .quote-block {
+        display: grid;
+        grid-template-columns: repeat(10, 1fr);
+        margin: 4rem 0;
+        padding-left: 4rem;       
+    }
+
+    .quote-main {
+        grid-column: 1 / 11;
+        text-align: center;       
+        font-style: italic;
+        width: 100%;
+    }
+
+    .quote-cite {
+        grid-column: 6 / 11;
+        font-style: normal; 
+    }
+
+    .sub-num {
+    font-weight: 600;
+    font-style: italic;
+    }
+
+    .sub-desc, .sub-year {
+        font-style: italic;
+    }
+
+    .sub-src {
+        display: block;
+        opacity: 0;
+        /* visibility: visible; */
+        transition: opacity 0.2s ease;
+    }
+
+    .sub-src::before {
+        content: "Source: ";
+        pointer-events: none;
+        font-weight: 600;
+    }
+
+</style>
+<section id="footnotes" class="footnotes footnotes-end-of-document"
+role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn1"><p>“Kötüler Sofistikedir, İyiler Vasat.” <em>eray</em>
+[<em>fabilog.com</em>]. 2016. Accessed (17 Mar 2026)
+https://web.archive.org/web/20161119041938/http://fabilog.com/kotuler-sofistikedir-iyiler-vasat/<a
+href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>SAUSSURE, Ferdinand de. <em>Course in General
+Linguistics</em>. London: Duckworth. 1983. Original work published in
+1916.<a href="#fnref2" class="footnote-back"
+role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>WITTGENSTEIN, Ludwig. <em>Tractatus
+Logico-Philosophicus</em>. London: Routledge. 2001. Original work
+published in 1921.<a href="#fnref3" class="footnote-back"
+role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>KHAN, Sal. “Descartes and Cartesian Coordinates” [Video
+File]. Uploaded by <em>Khan Academy</em> [<em>youtube.com</em>]. 2012.
+Accessed (12 Aug 2026) https://www.youtube.com/watch?v=N4nrdf0yYfM<a
+href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>“How Imaginary Numbers Were Invented” [Video File].
+Uploaded by <em>Veritasium</em> [<em>youtube.com</em>]. 2021. Accessed
+(12 Aug 2026) https://www.youtube.com/watch?v=cUzklzVXJwo<a
+href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>WOLFRAM, Stephen. “Stephen Wolfram - Is Mathematics
+Invented or Discovered” [Video File]. Uploaded by <em>Closer to
+Truth</em> [<em>youtube.com</em>]. 2016. Accessed (12 Aug 2026)
+https://www.youtube.com/watch?v=nUCwtLTUPQ4<a href="#fnref6"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>BAKIRCI, Çağrı Mert. “Matematik Bir Keşif mi, Yoksa İcat
+mı?”. <em>Evrim Ağacı</em>. 2019. Accessed (12 Aug 2026)
+https://evrimagaci.org/matematik-bir-kesif-mi-yoksa-icat-mi-8094<a
+href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>FOUCAULT, Michel. <em>This Is Not a Pipe</em>.
+Translated by James Harkness. Berkeley: University of California Press.
+1983. Original work published in 1968. Accessed (12 Aug 2026)
+https://monoskop.org/images/9/99/Foucault_Michel_This_Is_Not_a_Pipe.pdf<a
+href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>“Diamonds are a Scam -(De Beers Monopoly and Cartel,
+Genius Marketing, Blood Diamonds, Lab Diamonds)” [Video File]. Uploaded
+by <em>Alive &amp; Curious</em> [<em>youtube.com</em>]. 25 May 2024.
+Accessed (12 Aug 2026) https://www.youtube.com/watch?v=DInpiaXjD1E<a
+href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p>KHAN, Sal. “Functions of money | Financial sector | AP
+Macroeconomics” [Video File]. Uploaded by <em>Khan Academy</em>
+[<em>youtube.com</em>]. 21 Jun 2016. Accessed (12 Aug 2026)
+https://www.youtube.com/watch?v=ok2vtKnSZzY<a href="#fnref10"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p>“Periyodik Cetveldeki 100’den Fazla Element Arasında
+Altın Neden Bu Kadar Değerli?”. <em>crazycells [eksiseyler.com]</em>. 30
+Mar 2017. Accessed (12 Aug 2026)
+https://eksiseyler.com/periyodik-cetveldeki-100den-fazla-element-arasinda-altin-neden-bu-kadar-degerli<a
+href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn12"><p>“Nixon Shock”. <em>Wikipedia</em>. n.d. Accessed (22
+Sep 2026) https://en.wikipedia.org/wiki/Nixon_shock<a href="#fnref12"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn13"><p>NAKAMOTO, Satoshi. <em>Bitcoin: A Peer-to-Peer
+Electronic Cash System</em>. 2008. Accessed (22 Sep 2026)
+https://bitcoin.org/bitcoin.pdf<a href="#fnref13" class="footnote-back"
+role="doc-backlink">↩︎</a></p></li>
+<li id="fn14"><p>MARTIN, Felix. <em>Money: The Unauthorised
+Biography</em>. London: The Bodley Head. 2013.<a href="#fnref14"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn15"><p>EICHENGREEN, Barry. <em>Exorbitant Privilege: The Rise
+and Fall of the Dollar</em>. New York: Oxford University Press. 2011.<a
+href="#fnref15" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn16"><p>SINCLAIR, Timothy J. <em>The New Masters of Capital:
+American Bond Rating Agencies and the Politics of Creditworthiness</em>.
+Ithaca: Cornell University Press. 2005.<a href="#fnref16"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn17"><p>“Black Wednesday”. <em>Wikipedia</em>. n.d. Accessed
+(22 Sep 2026) https://en.wikipedia.org/wiki/Black_Wednesday<a
+href="#fnref17" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn18"><p>CHANCEL, L. et al. <em>World Inequality Report
+2022</em>. World Inequality Lab. 2022. Accessed (27 Sep 2026)
+https://wir2022.wid.world/<a href="#fnref18" class="footnote-back"
+role="doc-backlink">↩︎</a></p></li>
+<li id="fn19"><p>SARGIN, Güven Arif. “Demokrasi ve Mimarlık: Beden,
+Mekân, Siyaset II.” <em>Gas Mekan</em>. 2015. Accessed (12 Aug 2026)
+https://gasmekan.wordpress.com/2015/07/19/demokrasi-ve-mimarlik-beden-mekan-siyaset-ii/<a
+href="#fnref19" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn20"><p>ARENDT, Hannah. <em>The Human Condition</em>. Chicago:
+University of Chicago Press. 1958.<a href="#fnref20"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn21"><p>LEFEBVRE, Henri. <em>The Production of Space</em>.
+Translated by Donald Nicholson-Smith. Oxford: Blackwell. 1991. Original
+work published in 1974.<a href="#fnref21" class="footnote-back"
+role="doc-backlink">↩︎</a></p></li>
+<li id="fn22"><p>“John Berger / Ways of Seeing, Episode 1 (1972)” [Video
+File]. Uploaded by <em>Enlight Studies</em> [<em>youtube.com</em>]. 27
+Jul 2020. Accessed (12 Aug 2026)
+https://www.youtube.com/watch?v=P-4LwAuTw7k<a href="#fnref22"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn23"><p>BLOCH, Ernst. <em>The Principle of Hope</em>.
+Translated by Plaice, N. et al. Cambridge, MA: MIT Press. 1986. Original
+work published in 1954–1959 as <em>Das Prinzip Hoffnung</em>.<a
+href="#fnref23" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+</body>
+</html>
